@@ -7,4 +7,4 @@ ConventionalOptions supports the following containers:
 * StructureMap
 
 
-See the [Installation](https://github.com/derekgreer/conventional-commits/wiki/Installation) page for instructions on installing ConventionalOptions for each supported container.
+See the [Installation](https://github.com/derekgreer/conventional-options/wiki/Installation) page for instructions on installing ConventionalOptions for each supported container.
