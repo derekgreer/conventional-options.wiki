@@ -1,10 +1,11 @@
 ConventionalOptions supports the following containers:
 
-* The Microsoft .Net Core Dependency Injection Framework
-* Autofac
-* Lamar
-* Ninject
-* StructureMap
+
+* The Microsoft .Net Core Dependency Injection Framework - [ConventionalOptions.DependencyInjection](https://www.nuget.org/packages/ConventionalOptions.DependencyInjection/)
+* Autofac - [ConventionalOptions.Autofac](https://www.nuget.org/packages/ConventionalOptions.Autofac/)
+* Lamar - [ConventionalOptions.DependencyInjection](https://www.nuget.org/packages/ConventionalOptions.DependencyInjection/)
+* Ninject- [ConventionalOptions.Ninject](https://www.nuget.org/packages/ConventionalOptions.Ninject/)
+* StructureMap- [ConventionalOptions.StructureMap](https://www.nuget.org/packages/ConventionalOptions.StructureMap/)
 
 
-See the [Installation](https://github.com/derekgreer/conventional-options/wiki/Installation) page for instructions on installing ConventionalOptions for each supported container.
+Note: The Lamar DI Container is built using the base Microsoft Dependency Injection Container abstractions (i.e. ```ServiceCollection```) and therefore is supported by the [ConventionalOptions.DependencyInjection](https://www.nuget.org/packages/ConventionalOptions.DependencyInjection/) package.
