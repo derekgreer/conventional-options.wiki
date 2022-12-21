@@ -1,4 +1,4 @@
-ConventionalOptions provides the ```RegisterOptionsFromAssemblies(IConfiguration config, params Assembly[] assemblies)``` extension method for auto-registering all types with a suffix of **Options**.
+ConventionalOptions provides the ```RegisterOptionsFromAssemblies(params Assembly[] assemblies)``` extension method for auto-registering all types with a suffix of **Options**.
 
 ### Example Usage
 
@@ -12,7 +12,7 @@ var configuration = new ConfigurationBuilder()
 
 var services = new ServiceCollection();
 services.AddOptions();
-services.RegisterOptionsFromAssemblies(configuration, Assembly.GetExecutingAssembly());
+services.RegisterOptionsFromAssemblies(Assembly.GetExecutingAssembly());
 _container = services.BuildServiceProvider();
 
 
