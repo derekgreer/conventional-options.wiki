@@ -5,6 +5,6 @@ For example, when working with Autofac, one would use the ```AddOptions()``` met
 ```csharp
 var container = new ContainerBuilder()
                     .AddOptions()                                   // register Microsoft.Extensions.Options types
-                    .RegisterOptions<TestOptions>(configuration)    // ConventionalOptions registration
+                    .RegisterOptions<TestOptions>().                // ConventionalOptions registration
                     .Build();
 ```
